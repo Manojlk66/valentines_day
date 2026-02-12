@@ -1,0 +1,98 @@
+@media (max-width: 768px) {
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}}
+
+.outer{
+    height: 100vh;
+    background-color: pink;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.outer > .inner{
+    height: 350px;
+    width: 370px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 2px 4px 6px black;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.outer > .inner > h1{
+    color: red;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 30px;
+    text-transform: capitalize;
+    text-shadow: 2px 2px 3px black;
+    margin-bottom: 20px;
+}
+.outer > .inner > img{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    border-right: 2px solid blue;
+    border-left: 2px solid blue;
+    border-top: 2px solid orangered;
+    border-bottom: 2px solid orangered;
+   margin-bottom: 20px;
+}
+.outer > .inner > h4{
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    color: blue;
+    margin-bottom: 20px;
+}
+button{
+    padding: 10px;
+    border-radius: 20px;
+    background-color: orangered;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+nav{
+    display: flex;
+    background-color: black;
+    height: 80px;
+    color: cyan;
+    align-items: center;
+    justify-content: space-around;
+}
+audio{
+    height: 40px;
+    width: 150px;
+}
+.img{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+.img > h1{
+    color: orangered;
+    font-style: italic;
+    font-weight: bold;
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 30px;
+    text-shadow: 2px 2px 4px black;
+}
+.img > img{
+    height: 250px;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 6px black;
+    background-color: red;
+    margin: 20px;
+}
